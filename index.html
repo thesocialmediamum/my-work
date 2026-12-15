@@ -80,8 +80,6 @@
   .btn-gold:hover{background:var(--brown);border-color:var(--brown);color:var(--beige)}
   .nav .btn{padding:9px 18px;min-height:44px;background:var(--gold);border-color:var(--gold)}
   .nav .btn:hover{background:var(--brown);border-color:var(--brown);color:var(--beige)}
-  .nav .nav-contact{flex-direction:column;gap:1px;padding:7px 18px;line-height:1.15;text-align:center}
-  .nav .nav-contact small{font-size:11px;font-weight:700;letter-spacing:.01em}
 
   /* hero / hub, clean first screen: pill nav, headline, photo row */
   .hero{text-align:center;padding:clamp(44px,7vh,76px) 20px 0}
@@ -102,11 +100,6 @@
   .about-lines p:nth-child(2){font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(19px,2.4vw,23px);color:var(--brown)}
   .page-head .about-lines{margin-top:22px}
   .ctas{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .email-under{display:block;margin-top:12px;font-size:15px;font-weight:700;color:var(--brown);text-decoration:underline;text-underline-offset:3px;word-break:break-all}
-  .ctas .email-under{flex-basis:100%;text-align:center;margin-top:2px}
-  .teams-hero .ctas .email-under{text-align:left}
-  .community .email-under{color:var(--beige)}
-  .mobile-menu .email-under{text-align:center}
   /* one hero photo under the headline */
   .hero-photo{width:min(430px,86vw);margin:clamp(36px,6vh,56px) auto 0;border-radius:24px;overflow:hidden;border:1px solid var(--tan-line)}
   .hero-photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 18%}
@@ -269,7 +262,8 @@
   body[data-active="brands"] .contact h2 .u{text-decoration:none}
   .brands-intro{max-width:780px;margin:0 auto 64px;text-align:center}
   .brands-intro p{margin:0;font-size:clamp(18px,2.2vw,21px);line-height:1.7;color:var(--body-soft)}
-  .brands-intro p + p{margin-top:14px;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(20px,2.6vw,25px);color:var(--brown)}
+  .brands-intro p + p{margin-top:14px}
+  .brands-intro p:last-child{margin-top:18px;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(20px,2.6vw,25px);color:var(--brown)}
   .brands-sec{margin-top:64px}
   .brands-sec > h2{margin:0 0 14px;font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.15}
   .brands-sec > p{margin:0 0 24px;font-size:16.5px;line-height:1.7;color:var(--body-soft);max-width:720px}
@@ -489,7 +483,7 @@
         </div>
       </div>
       <a class="nav-link" href="#portfolio" data-nav="portfolio">Portfolio</a>
-      <a class="btn nav-contact" href="mailto:hello@thesocialmediamum.com"><span>Contact Me</span><small>hello@thesocialmediamum.com</small></a>
+      <a class="btn" href="mailto:hello@thesocialmediamum.com">Contact Me</a>
     </nav>
     <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span><span></span>
@@ -504,7 +498,6 @@
       </div>
       <a href="#portfolio" data-nav="portfolio">Portfolio</a>
       <a class="btn" href="mailto:hello@thesocialmediamum.com">Contact Me</a>
-      <a class="email-under" href="mailto:hello@thesocialmediamum.com">hello@thesocialmediamum.com</a>
     </nav>
   </header>
 </div>
@@ -518,7 +511,6 @@
     <p class="kicker">Content Strategist | Social Media Manager | Brand Video Creator</p>
     <div class="ctas">
       <a class="btn btn-gold" href="mailto:hello@thesocialmediamum.com">Contact Me &#8599;</a>
-      <a class="email-under" href="mailto:hello@thesocialmediamum.com">hello@thesocialmediamum.com</a>
     </div>
   </div>
 
@@ -626,7 +618,6 @@
     <h1>Hire me to show your product in real life.</h1>
     <div class="ctas">
       <a class="btn btn-gold" href="mailto:hello@thesocialmediamum.com?subject=UGC%20video%20for%20my%20product">Email me about your product &#8599;</a>
-      <a class="email-under" href="mailto:hello@thesocialmediamum.com">hello@thesocialmediamum.com</a>
     </div>
   </div>
 
@@ -634,7 +625,9 @@
 
   <div class="page-body"><div class="wrap">
     <div class="brands-intro">
-      <p>I'm Mine. I make UGC, product demos, reviews and unboxings for brands. I use the product at home or in my business, talk about it in plain words, add humour where it fits, and tell people where to get it. Storytelling is my strength.</p>
+      <p>I&rsquo;m Mine. I&rsquo;m a mom building my business from home in Nigeria, so my filming days look like real life. A tripod on the table, work waiting on my laptop, and somebody small calling my name just as I press record. I laugh, I sort it out, and I keep filming. That is the life your customers are living too.</p>
+      <p>So I don&rsquo;t read your brief to the camera like a newsreader. I use your product in my real day, show the problem it solves, and talk about it in plain words, the way I would tell a friend. Hire me for UGC for your page or your ads, a product demo, a review, an unboxing, or a video on my own page. I will show people how it works, why it matters, and exactly where to get it.</p>
+      <p>People skip adverts. They stop for real life told well. No big grammar, just a story they can see themselves in.</p>
     </div>
 
     <div class="brands-sec" style="margin-top:0">
@@ -776,7 +769,6 @@
       </ul>
       <p>The WhatsApp community is not live yet. Join the waitlist by email and I&rsquo;ll tell you when it opens.</p>
       <a class="btn btn-gold mail-btn" href="mailto:hello@thesocialmediamum.com?subject=Monetize%20Moms%20waitlist&amp;body=Hi%20Mine%2C%20please%20add%20me%20to%20the%20Monetize%20Moms%20waitlist." aria-label="Join the Monetize Moms waitlist by email">Join the waitlist by email &#8599;</a>
-      <a class="email-under" href="mailto:hello@thesocialmediamum.com">hello@thesocialmediamum.com</a>
     </div>
 
 
@@ -795,7 +787,6 @@
         </div>
         <!-- Placeholder: swap this mailto for the 1:1 payment link when it's ready -->
         <a class="btn btn-gold book-btn mail-btn" href="mailto:hello@thesocialmediamum.com?subject=1%3A1%20booking&amp;body=Hi%20Mine%2C%20I%20want%20to%20book%20a%201%3A1%20with%20you." aria-label="Book a 1:1 by email">Book 1:1 &#8599;</a>
-        <a class="email-under" href="mailto:hello@thesocialmediamum.com">hello@thesocialmediamum.com</a>
       </article>
       <article class="exp-card">
         <h3 style="margin-top:0">Group Reels Challenge</h3>
@@ -817,7 +808,6 @@
         <div class="ctas">
           <a class="btn btn-gold" href="mailto:hello@thesocialmediamum.com?subject=Content%20for%20our%20team">Email Me &#8599;</a>
           <a class="btn" href="#teams" data-scroll="teams-work">See My Work</a>
-          <a class="email-under" href="mailto:hello@thesocialmediamum.com">hello@thesocialmediamum.com</a>
         </div>
       </div>
     </div>
@@ -1054,7 +1044,7 @@
   <h2>Tell me what you&rsquo;re <span class="u">building</span>.</h2>
   <p>Email me and I&rsquo;ll reply myself.</p>
   <div class="contact-actions">
-    <a class="btn" href="mailto:hello@thesocialmediamum.com">hello@thesocialmediamum.com ↗</a>
+    <a class="btn" href="mailto:hello@thesocialmediamum.com">Email Me ↗</a>
     <a class="btn btn-alt" href="https://www.linkedin.com/in/minesuanugeorge" target="_blank" rel="noopener">LinkedIn ↗</a>
   </div>
   <div class="foot">
