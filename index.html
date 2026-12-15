@@ -281,6 +281,23 @@
   .faq details:last-child{border-bottom:1px dashed var(--tan-line)}
   .faq summary{cursor:pointer;font-weight:800;font-size:16.5px;padding:14px 0;min-height:44px}
   .faq details p{margin:0 0 16px;font-size:15.5px;line-height:1.7;color:var(--body-soft);max-width:760px}
+  /* brands page, compact */
+  .page[data-page="brands"] .page-body{padding:32px 0 48px}
+  .page[data-page="brands"] .brands-sec{margin-top:40px}
+  .page[data-page="brands"] .audience{padding:28px 32px}
+  .page[data-page="brands"] .audience h2{font-size:clamp(22px,3vw,28px);margin-bottom:8px}
+  .page[data-page="brands"] .aud-big{font-size:clamp(24px,3.6vw,34px);margin-bottom:8px}
+  .brands-offers{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .brands-offers li{background:var(--beige-light);border:1px solid var(--tan-line);border-radius:14px;padding:16px 18px;line-height:1.55;color:var(--body-soft);font-size:15px}
+  .brands-offers strong{display:block;color:var(--brown);font-family:"Playfair Display",Georgia,serif;font-size:18px;margin-bottom:4px}
+  .brands-start{margin:20px 0 0 !important;font-size:15.5px !important}
+  @media (max-width:700px){.brands-offers{grid-template-columns:1fr}}
+  @media (max-width:520px){
+    .page[data-page="brands"] .video-grid{grid-template-columns:1fr 1fr;gap:14px}
+    .page[data-page="brands"] .vbody{padding:14px}
+    .page[data-page="brands"] .video h3{font-size:16px}
+    .page[data-page="brands"] .audience{padding:24px 20px}
+  }
   @media (max-width:900px){.process{grid-template-columns:1fr 1fr}.audience{padding:30px 24px}}
   @media (max-width:520px){.process{grid-template-columns:1fr}}
 
@@ -630,67 +647,31 @@
     </div>
   </div>
 
-
-
   <div class="page-body"><div class="wrap">
-    <div class="brands-intro">
-      <p>I&rsquo;m Mine. I&rsquo;m a mom building my business from home in Nigeria, so my filming days look like real life. A tripod on the table, work waiting on my laptop, and somebody small calling my name just as I press record. I laugh, I sort it out, and I keep filming. That is the life your customers are living too.</p>
-      <p>So I don&rsquo;t start with your product. I start with the moment your customer knows too well. The stress. The small embarrassment. The thing she has been managing somehow and wishes somebody would just make easier. Then your product walks into that story and does its work, in my hands, in my real day, in plain words. The way I would tell a friend, &ldquo;Ah, this one helped me o. Come and see how.&rdquo;</p>
-      <p>People skip adverts. They stop for real life told well. No big grammar, just a story they can see themselves in.</p>
-    </div>
-
     <div class="brands-sec" style="margin-top:0">
       <h2>Your product, inside a story people finish watching</h2>
       <p>Your customer is scrolling fast. She has seen plenty adverts today and skipped almost all of them. What stops her thumb is not a logo. It is a woman like her, in a real house, facing a real problem, finding a way through it. That is where I put your product.</p>
-      <p class="ai-note">If your product is an AI tool, <strong>I already use AI in my work</strong> for research, planning and systems. So I can show yours inside a real working day, the way your customer would actually use it, not as a shiny new toy.</p>
-      <div class="work-grid">
-        <article class="work-card">
-          <h3>UGC for your page or your ads</h3>
-          <p>I film the story, you post it where your customers already are. They meet the problem first, they feel it, then they watch your product solve it in real life. By the time I say where to get it, buying feels like the natural next step, not a sales pitch that jumped out at them.</p>
-        </article>
-        <article class="work-card">
-          <h3>A demo that feels like help, not a manual</h3>
-          <p>Nobody wakes up excited to read instructions. So I start where the confusion starts, show my hands doing it step by step, and let people see the exact moment it clicks. When somebody understands it, she trusts it. And people buy what they trust.</p>
-        </article>
-        <article class="work-card">
-          <h3>A review or unboxing with honest eyes</h3>
-          <p>The box arrives. I open it the way your customer would, curious, a little sceptical, hoping it is worth her money. I try it in front of her, react honestly, and say plainly who it will help. That honesty is what makes the recommendation believable.</p>
-        </article>
-        <article class="work-card">
-          <h3>A video on my page</h3>
-          <p>My audience did not follow me for adverts. They follow a mom building income from home, telling the truth about the journey. When your product enters that story and genuinely helps, it borrows trust I have spent years building, with your link or your page right there for the sale.</p>
-        </article>
-      </div>
+      <p class="ai-note">If your product is an AI tool, I already use AI in my work for research, planning and systems. So I can show yours inside a real working day, the way your customer would actually use it, not as a shiny new toy.</p>
+      <ul class="brands-offers">
+        <li><strong>UGC for your page or your ads</strong>I film it. You post it.</li>
+        <li><strong>A demo, not a manual</strong>Step by step, in real life, until it clicks.</li>
+        <li><strong>A review or unboxing</strong>I try it and say plainly who it will help.</li>
+        <li><strong>A video on my page</strong>Your product in front of an audience that trusts me.</li>
+      </ul>
+      <p class="brands-start"><strong>How we start:</strong> email me what you sell and your deadline. We agree price and date. I film. You get a video ready to sell.</p>
     </div>
 
-    <div class="brands-sec">
-      <h2>Story first. Product inside. Sale at the end.</h2>
-      <p>First, I live with your product before I ever press record. I use it in my home and in my business, I notice where it saves me time, where it surprises me, and the exact words I would use to tell another woman about it. That is the story. I don&rsquo;t read your brief to the camera like a newsreader.</p>
-      <p>Then I film it the way life actually happens here. The problem shows up first, the way it shows up for your customer. Your product comes in and changes something she can see. I name who it is for and what it fixes in the words people use every day, no big grammar, so she can picture herself in my place.</p>
-      <p>And I never leave her hanging at the end. I tell her exactly what to do next, where to buy, who to message, which link to tap. Because a story that only gets views has not finished its job. The story earns the trust. The trust makes the sale.</p>
-    </div>
+
 
     <div class="brands-sec">
-      <h2>How we start</h2>
-      <div class="process">
-        <div class="step"><div class="s-num">1</div><h3>Email me your story</h3><p>Tell me what you sell, who it helps, and the problem it solves for her. Add your deadline too.</p></div>
-        <div class="step"><div class="s-num">2</div><h3>We agree the plan</h3><p>We settle the price, the date, and where the video will live, your page, my page, or your ads.</p></div>
-        <div class="step"><div class="s-num">3</div><h3>I live with it, then film</h3><p>You send the product or give me access to the app. I use it in my real day first, then I tell its story.</p></div>
-        <div class="step"><div class="s-num">4</div><h3>You get a video ready to sell</h3><p>I send it to you, or post it on my page, whichever we agreed, with a clear next step for buyers.</p></div>
-      </div>
-    </div>
-
-    <div class="brands-sec">
-      <h2>Stories I have already told for brands</h2>
-      <p>Real products, real life, told the way I talk to my own people. Tap a video to watch it on Instagram.</p>
+      <h2>Brand videos</h2>
     </div>
     <div class="video-grid">
       <a class="video" href="https://www.instagram.com/reel/DM71ijror4Y/" target="_blank" rel="noopener">
         <div class="thumb"><img src="assets/reel-fidelity.jpg" alt="Cover of Mine's Fidelity Bank reel: Fidelity Bank Empowerment Program" width="1080" height="1920" loading="lazy" /><span class="play" aria-hidden="true">▶</span></div>
         <div class="vbody">
           <h3>Fidelity Bank</h3>
-          <p>Every small business owner knows that season where you are doing everything yourself and praying the money stretches. I told that story, then showed how their Empowerment Program steps in to support owners like us. They hired me a second time.</p>
-          <div class="vstats">410 likes · 111 comments</div>
+          <div class="vstats">410 likes · 111 comments · Hired twice</div>
           <div class="watch">Watch on Instagram ↗</div>
         </div>
       </a>
@@ -698,7 +679,6 @@
         <div class="thumb"><img src="assets/reel-zoho.jpg" alt="Cover of Mine's reel about apps she uses as a creator, including Zoho Invoice" width="1080" height="1920" loading="lazy" /><span class="play" aria-hidden="true">▶</span></div>
         <div class="vbody">
           <h3>Zoho Invoice</h3>
-          <p>Creator life is plenty tabs open and clients to chase. I walked through the apps that keep my own work moving, with Zoho Invoice inside the story, sending proper invoices instead of awkward reminders. Paid partnership.</p>
           <div class="vstats">174 likes · 42 comments</div>
           <div class="watch">Watch on Instagram ↗</div>
         </div>
@@ -707,7 +687,6 @@
         <div class="thumb"><img src="assets/reel-shimbol.jpg" alt="Cover of Mine's Shimbol CP5 reel" width="1080" height="1920" loading="lazy" /><span class="play" aria-hidden="true">▶</span></div>
         <div class="vbody">
           <h3>Shimbol Tech</h3>
-          <p>Filming alone with your back camera means guessing, retaking, and praying you are even in frame. I showed that struggle, then the CP5 monitor letting me finally see myself while I film.</p>
           <div class="vstats">261 likes · 65 comments</div>
           <div class="watch">Watch on Instagram ↗</div>
         </div>
@@ -716,7 +695,6 @@
         <div class="thumb"><img src="assets/reel-telesin.jpg" alt="Cover of Mine's Telesin reel, holding the magnetic travel holder" width="640" height="1136" loading="lazy" /><span class="play" aria-hidden="true">▶</span></div>
         <div class="vbody">
           <h3>Telesin</h3>
-          <p>Ideas don&rsquo;t wait until you get home. I showed how their magnetic travel holder lets me set up and film wherever I am, so the moment does not pass me by.</p>
           <div class="vstats">60 likes · 9 comments</div>
           <div class="watch">Watch on Instagram ↗</div>
         </div>
@@ -726,22 +704,22 @@
     <div class="brands-sec audience">
       <h2>Who watches my videos</h2>
       <p class="aud-big">Moms, small business owners and creators</p>
-      <p>They watch between school runs, shop hours and late night planning, learning how to make content and make money from it. They trust what I show them because I live the life they are building. Business tools, creator gear, and products for moms and small businesses belong in that story.</p>
+      <p>They trust what I show them because I live the life they are building.</p>
     </div>
 
     <div class="brands-sec faq">
       <h2>Questions brands ask me</h2>
       <details>
         <summary>How much do you charge?</summary>
-        <p>It depends on the story we are telling. How many videos you want, and where they will live, on my page, on your page, or both. Email me your product and your deadline, and I will send you my price. No guessing games.</p>
+        <p>It depends on the number of videos and where they will live. Email me for my price.</p>
       </details>
       <details>
         <summary>Can you follow our brief?</summary>
-        <p>Yes, and I will honour it. Send me the points I must say and anything I must not say. Then let me weave them into the story in my own words, the way I talk to my audience, so people hear a woman they trust and not somebody reading lines off a page.</p>
+        <p>Yes. Send your must say points. I will say them in my own words.</p>
       </details>
       <details>
         <summary>How long will it take?</summary>
-        <p>It depends on when the product reaches me, because I use it in my real life before I film its story. Tell me your deadline, we agree the date before we start, and I keep to it. Your launch will not be waiting on me.</p>
+        <p>We agree the date before we start. I keep to it.</p>
       </details>
     </div>
   </div></div>
