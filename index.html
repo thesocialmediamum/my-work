@@ -332,6 +332,15 @@
   .cred-card li a{text-decoration:none;display:block}
   .cred-card li a:hover .cred-name{box-shadow:inset 0 -3px 0 var(--gold)}
   .cred-arrow{color:var(--gold);font-family:"DM Sans",system-ui,sans-serif;font-weight:900;font-size:16px}
+  /* press features, home */
+  .press-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;max-width:1080px;margin:0 auto;padding:0 20px}
+  .press-card{background:var(--beige-light);border:1px solid var(--tan-line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px;text-decoration:none;transition:transform .15s ease}
+  a.press-card:hover{transform:translateY(-4px)}
+  .press-card h3{margin:0;font-size:24px;font-weight:700;line-height:1.2}
+  .press-card p{margin:0;line-height:1.65;color:var(--body-soft);font-size:15.5px}
+  .press-card .press-cta{margin-top:auto;padding-top:8px;font-weight:900;font-size:14.5px;box-shadow:inset 0 -3px 0 var(--gold);align-self:flex-start;padding-bottom:2px}
+  @media (max-width:900px){.press-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.press-grid{grid-template-columns:1fr}.press-card{padding:24px 22px}}
   .expertise{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
   .expertise .chip{background:var(--beige-light);border:1.5px solid var(--brown);padding:10px 18px;font-size:14px}
 
@@ -578,6 +587,35 @@
         <p>"Seriously this challenge has really helped me. I have gotten more than 100 followers, even engagement on my post has really increased. I got two customers last week that pay better money for my service and got invited by reputable organization in my area to give a health talk."</p>
         <footer>Dietitian Lydia Ayankoso</footer>
       </blockquote>
+    </div>
+  </section>
+
+  <section aria-label="Press features">
+    <div class="sec-head">
+      <h2>Featured in the <span class="serif">press</span></h2>
+      <p>Features and recognition for my work teaching business owners and creators to grow online.</p>
+    </div>
+    <div class="press-grid">
+      <a class="press-card" href="https://www.vanguardngr.com/2025/11/how-oghenemine-george-is-empowering-entrepreneurs-to-grow-online/" target="_blank" rel="noopener">
+        <h3>Vanguard Nigeria</h3>
+        <p>How Oghenemine George is empowering entrepreneurs to grow online.</p>
+        <span class="press-cta">Read the feature ↗</span>
+      </a>
+      <a class="press-card" href="https://www.thisdaylive.com/2024/03/20/iwd-2024-mainstack-celebrates-african-female-creators-on-new-york-times-square/" target="_blank" rel="noopener">
+        <h3>This Day</h3>
+        <p>Featured in This Day Live among African female creators celebrated by Mainstack in Times Square, New York, for International Women’s Day 2024.</p>
+        <span class="press-cta">Read the feature ↗</span>
+      </a>
+      <a class="press-card" href="https://www.instagram.com/p/DRUMY22DByk/" target="_blank" rel="noopener">
+        <h3>Empire Magazine Africa</h3>
+        <p>Game Changers cover feature, celebrating my work helping creators and small business owners simplify online visibility.</p>
+        <span class="press-cta">See the cover ↗</span>
+      </a>
+      <a class="press-card" href="https://mainstack.com/blog/international-womens-day-2024-african-female-creators-mainstack/" target="_blank" rel="noopener">
+        <h3>Mainstack</h3>
+        <p>Featured by Mainstack among African female creators, with my work shown in Times Square, New York.</p>
+        <span class="press-cta">Read the feature ↗</span>
+      </a>
     </div>
   </section>
 </div>
@@ -1160,7 +1198,7 @@
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reduceMotion && "IntersectionObserver" in window) {
     var revealEls = document.querySelectorAll(
-      ".sec-head,.door,.quote,.pain-band,.who-photo,.proof-card,.video,.case-card2,.exp-card,.cred-card,.filming,.cols > div,.block,.stat,.resp-list li,.work-card"
+      ".sec-head,.door,.quote,.pain-band,.who-photo,.proof-card,.video,.case-card2,.exp-card,.cred-card,.filming,.cols > div,.block,.stat,.resp-list li,.work-card,.press-card"
     );
     revealEls.forEach(function(el){
       el.classList.add(el.querySelector("a,button") ? "reveal-slide" : "reveal");
